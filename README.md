@@ -1,16 +1,30 @@
 # operator_game_flutter
 
-A new Flutter project.
+A Flutter front end for [OperatorGame](https://github.com/rfd62794/OperatorGame), the Rust slime dispatch simulator.
 
-## Getting Started
+## What it does
 
-This project is a starting point for a Flutter application.
+The game logic stays in the OperatorGame Rust crate. This app shows it with a Flutter (Material 3) interface and talks to the Rust code through `flutter_rust_bridge` v2. The UI includes a dashboard and slime cards, and sends commands such as staging a slime, equipping a hat, launching a mission and renaming a slime. State is managed with Riverpod.
 
-A few resources to get you started if this is your first Flutter project:
+`CONSTITUTION.md` sets the split between the Rust core and the Flutter shell. `docs/` holds the UI parity spec and the hand-off notes.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Requirements
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter (Dart SDK 3.10 or newer)
+- Rust toolchain
+- A checkout of OperatorGame next to this folder: `rust/Cargo.toml` expects it at `../../OperatorGame` relative to the `rust` folder.
+
+## Run
+
+```
+flutter pub get
+flutter run
+```
+
+## Status
+
+Archived on GitHub.
+
+## License
+
+MIT. Copyright (c) Robert Floyd Dugger (RFD IT Services). See `LICENSE`.
